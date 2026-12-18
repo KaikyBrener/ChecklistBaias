@@ -98,3 +98,14 @@ O banco, o segredo de sessão e os backups ficam em `data/` e **não são versio
 - Sair encerra a sessão em todos os aparelhos da pessoa, não só no atual.
 - Não há tela para renomear ou desativar uma central (a API tem); baias e equipamentos têm.
 - O compose com HTTPS (`docker-compose.https.yml`) é validado no CI só quanto à sintaxe; o certificado e o nome de rede precisam ser conferidos no servidor.
+
+## Estado atual
+
+MVP concluído e entregue para demonstração (PR #12, `feat/entrega-mvp`, 11/11/2026): checklist por turno, ocorrências com histórico, painel com indicadores, cadastro, perfis e exportação CSV, com 29 testes no servidor e CI em Node 22 e 26. Ainda não foi implantado com dados reais; o piloto com o coordenador está descrito em [docs/IMPLANTACAO.md](docs/IMPLANTACAO.md).
+
+## Próximos passos
+
+1. Implantar na rede interna e rodar o piloto com um coordenador antes de abrir para todos os turnos.
+2. Revisar as atualizações abertas pelo Dependabot (imagem Node, `actions/setup-node`, `better-sqlite3` e dependências do front e do servidor) depois que o CI passar nelas.
+3. Avisos automáticos (e-mail ou Teams) para equipamento parado e checklist atrasado, se a gestão pedir: hoje é a maior lacuna para o uso diário.
+4. Testes do front-end: os 29 testes atuais cobrem só o servidor.
