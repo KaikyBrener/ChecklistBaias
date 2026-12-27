@@ -4,6 +4,8 @@ Sistema para registrar, a cada troca de turno, o estado dos equipamentos de cada
 
 **O problema que resolve:** equipamento quebrado só aparece quando alguém reclama, não há registro de quando começou, quanto tempo ficou parado nem se quebra sempre no mesmo lugar. Aqui, cada defeito vira uma ocorrência com data, hora, autor e histórico, do aviso até o conserto.
 
+![Tela do sistema](docs/tela.png)
+
 ## Como funciona
 
 - **Estrutura:** Central → Baia (1 a 15) → Equipamentos (monitores, computador, headset, teclado e mouse, telefone, nobreak). Tudo editável no cadastro.
